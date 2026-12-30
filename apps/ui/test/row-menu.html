@@ -1,0 +1,8 @@
+<div id="root"></div><script type="module">
+  import React from "react"
+  import { createRoot } from "react-dom/client"
+  import { RowMenu } from "/src/RowMenu.tsx"
+  createRoot(document.querySelector("#root")).render(React.createElement(RowMenu, { label: "Actions" },
+    React.createElement("button", { role: "menuitem", disabled: true }, "Edit"),
+    React.createElement("button", { role: "menuitem" }, "Rename")))
+</script>

@@ -20,6 +20,7 @@ export function RowMenu({ label, children }: Props) {
 
   useEffect(() => {
     if (!open) return
+    menuRef.current?.querySelector<HTMLButtonElement>("[role=menuitem]:not(:disabled)")?.focus()
     const onMouseDown = (e: MouseEvent) => {
       const t = e.target as Node
       if (triggerRef.current?.contains(t) || menuRef.current?.contains(t)) return
